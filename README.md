@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://github.com/nikhilxsunder/fedfred/blob/8dcdaa56a423580aa26df03789480b869b90fcc9/assets/exported/fedfred_banner_transparent.png"  alt="FedFred Logo">
+    <img src="https://raw.githubusercontent.com/nikhilxsunder/fedfred/main/assets/exported/fedfred_banner_transparent.png"  alt="FedFred Logo">
 </div>
 
 ## A modern python package for interacting with the Federal Reserve Bank of St. Louis FRED, GeoFRED, ALFRED, and FRASER APIs.
@@ -29,7 +29,7 @@
 
 #### Institutions / Organizations
 
-<a href="https://herbert.miami.edu/" title="University of Miami Herbert Business School">
+<a href="https://herbert.miami.edu/" title="University of Miami Business School">
     <img src="https://mbaworldsummit.com/wp-content/uploads/2019/06/Miami-BU-Logo.png"
          alt="University of Miami Herbert Business School"
          height="150">
@@ -41,13 +41,31 @@
   <a href="https://github.com/wilsonfreitas/awesome-quant" title="Awesome Quant">
     <img src="https://raw.githubusercontent.com/sindresorhus/awesome/main/media/logo.svg"
          alt="Awesome Quant"
-         height="75">
+         height="120">
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://conda-forge.org/" title="conda-forge">
     <img src="https://numfocus.org/wp-content/uploads/2018/09/conda-forge-square.png"
          alt="conda-forge"
-         height="75">
+         height="120">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/erskordi/Autonomous_Fed/tree/main" title="autofed">
+    <img src="https://raw.githubusercontent.com/erskordi/Autonomous_Fed/src/assets/exported/autofed_banner.png"
+         alt="conda-forge"
+         height="120">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/nikhilxsunder/cultivars" title="cultivars">
+    <img src="https://raw.githubusercontent.com/nikhilxsunder/cultivars/main/assets/exported/cultivars_banner_transparent.png"
+         alt="conda-forge"
+         height="120">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/nikhilxsunder/cultivars-data" title="cultivars-data">
+    <img src="https://raw.githubusercontent.com/nikhilxsunder/cultivars-data/main/assets/exported/cultivars_data_banner.png"
+         alt="conda-forge"
+         height="120">
   </a>
 </div>
 
